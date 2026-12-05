@@ -7,7 +7,7 @@ on:
 jobs:
   scan:
     name: Security Scan
-    uses: chrisns/.github/.github/workflows/security-scan.yml@1fe98ae72c5db21f9a06d78de3f0af3d2bbea9d8 # main
+    uses: chrisns/.github/.github/workflows/security-scan.yml@beb01947f159ba570d3fc51d33c1907f656780b4 # main
     permissions:
       security-events: write
       statuses: write
